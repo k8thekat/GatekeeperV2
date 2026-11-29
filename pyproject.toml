@@ -94,3 +94,7 @@ useLibraryCodeForTypes           = true
 typeCheckingMode                 = "standard"
 pythonVersion                    = "3.10"
 reportIncompatibleMethodOverride = false
+
+[tool.neko_changelog]
+version_file = "gatekeeper/__init__.py"
+branch = "developer"
