@@ -29,7 +29,7 @@ jobs:
 
       # Writes CHANGELOG.md and stops. A push without a version bump leaves the file as it is and passes.
       - name: Generate Changelog
-        run: uvx --from "git+https://x-access-token:${{ secrets.NEKO_DEVKIT_TOKEN }}@github.com/k8thekat/neko_devkit@v0.2.0" neko-changelog
+        run: uvx --from "git+https://x-access-token:${{ secrets.NEKO_DEVKIT_TOKEN }}@github.com/k8thekat/neko_devkit@v0.3.1" neko-changelog
 
       # A plain push, so a push that landed during the run makes this one fail instead of being overwritten.
       - name: Commit and push
