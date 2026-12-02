@@ -1,3 +1,63 @@
+# Version - 1.0.3a - [9a70776](https://github.com/k8thekat/GatekeeperV2/commit/9a70776)
+## License metadata
+- *Claude AI-Assisted*
+
+### pyproject.toml
+- Updated `license` to the SPDX string `GPL-3.0-or-later`.
+	- setuptools drops the table form on 2027-02-18.
+- Added `license-files`.
+- Removed the license classifier.
+- Raised the `setuptools` minimum to `77.0`.
+
+## neko_devkit pin
+- *Claude AI-Assisted*
+
+### .github/workflows/changelog.yml
+- Moved the neko_devkit pin to v0.3.1.
+	- It writes the subject line as the theme for a commit with no theme line.
+
+## neko_devkit changelog
+- *Claude AI-Assisted*
+
+### .github/workflows/changelog.yml
+- Replaced with the neko_devkit workflow, pinned to v0.2.0.
+
+### .github/workflows/scripts/gen_changelog.py
+- Removed, `neko-changelog` replaces it.
+
+### pyproject.toml
+- Added the version file and branch for `neko-changelog`.
+
+## Changelog workflow runs from this repo
+
+
+### .github/workflows/changelog.yml
+- The checkout and script paths pointed at `AMPAPI_Python`, so the `cd` step failed before the generator ran.
+
+## Changelog generator fixes
+
+
+### .github/workflows/scripts/gen_changelog.py *w/Claude
+- Version lookup searches for the first `# Version -` header instead of assuming line 0, and accepts the older `## Version -`.
+- Fixed the first line of every commit being dropped; `git log` was passed `'--format="%B"'`, and without a shell the quotes are literal.
+	- Theme headers were lost and a `$` first line was never skipped once a release spanned more than one commit.
+- Headers are one `#` deeper than the commit line and always spaced, so `# file.py` becomes `## file.py` and `## Sub` nests as `### Sub`.
+- Branch check uses `git branch --show-current` instead of the first line of `git branch`, which is alphabetical.
+- The branch error message reported the closed `changelog` file instead of the branch.
+
+## Partial changes and refactoring.
+
+
+## Partial changes commit for changing dev env.
+
+
+## Changelog.md
+- Reverted back to `ALPHA` | Version `1.0.2a`
+- Pushed `1.0.2a` changes.
+
+## build.py
+- Fixed pathing for version check.
+
 ## Version - 1.0.2a - [9d2c55d](https://github.com/k8thekat/GatekeeperV2/commit/9d2c55d)
 #### .gitignore
 - Added the `wiki` directory.
