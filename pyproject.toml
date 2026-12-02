@@ -1,5 +1,5 @@
 [build-system]
-requires      = ["setuptools>=61.0"]
+requires      = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -11,11 +11,11 @@ authors = [
 description = "A Python wrapper for the AMP API by CubeCoders"
 readme = { file = "README", content-type = "text/markdown" }
 requires-python = ">=3.10.0"
-license = { file = "LICENSE" }
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
